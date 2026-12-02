@@ -1,0 +1,3 @@
+UID    Name           D.o.B       Age    Raw    Score Rounded    Score Category
+-----  -------------  ----------  -----  -----  ---------------  ----------------
+13     Rishab Basnet  2005-10-23  21     87.1   85               Upper First
